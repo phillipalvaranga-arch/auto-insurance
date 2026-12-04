@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-03T15:00:29Z",
+ "checked": "2026-12-04T20:43:40Z",
  "sites": {
   "statefarm": {
    "code": 401,
@@ -73,9 +73,9 @@
   "nw": {
    "code": 200,
    "state": "up",
-   "pageUpdated": "2026-11-02",
+   "pageUpdated": "2026-12-02",
    "inApp": "2026-11-02",
-   "newer": false
+   "newer": true
   },
   "icom": {
    "code": 200,
