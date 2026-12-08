@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-06T20:24:50Z",
+ "checked": "2026-12-08T01:54:31Z",
  "sites": {
   "statefarm": {
    "code": 401,
@@ -38,7 +38,7 @@
    "state": "up"
   },
   "germania": {
-   "code": 200,
+   "code": 202,
    "state": "up"
   },
   "mercury": {
