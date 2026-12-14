@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-13T04:20:21Z",
+ "checked": "2026-12-14T03:44:33Z",
  "sites": {
   "statefarm": {
    "code": 401,
@@ -30,8 +30,8 @@
    "state": "up"
   },
   "txfb": {
-   "code": 0,
-   "state": "unknown"
+   "code": 200,
+   "state": "up"
   },
   "aaa": {
    "code": 200,
