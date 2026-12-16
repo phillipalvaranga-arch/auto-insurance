@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T05:53:33Z",
+ "checked": "2026-12-16T21:00:43Z",
  "sites": {
   "statefarm": {
    "code": 401,
@@ -38,7 +38,7 @@
    "state": "up"
   },
   "germania": {
-   "code": 200,
+   "code": 202,
    "state": "up"
   },
   "mercury": {
@@ -80,9 +80,9 @@
   "icom": {
    "code": 200,
    "state": "up",
-   "pageUpdated": "2026-01-06",
+   "pageUpdated": "2026-12-16",
    "inApp": "2026-01-06",
-   "newer": false
+   "newer": true
   },
   "jdp": {
    "code": 200,
