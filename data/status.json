@@ -1,9 +1,9 @@
 {
- "checked": "2026-12-27T18:00:13Z",
+ "checked": "2026-12-28T22:21:16Z",
  "sites": {
   "statefarm": {
-   "code": 200,
-   "state": "up"
+   "code": 401,
+   "state": "blocked"
   },
   "geico": {
    "code": 200,
@@ -38,7 +38,7 @@
    "state": "up"
   },
   "germania": {
-   "code": 202,
+   "code": 200,
    "state": "up"
   },
   "mercury": {
